@@ -15,9 +15,7 @@
 
 <img  alt="image" src="https://github.com/user-attachments/assets/b5390e4a-d639-43f3-b8e4-44c29e1fcf95" />
 
-<br/><br/>
-_Note: All 15 tool's development is completed but since I may not have covered all edge cases this is not directly production deployable. 
-<br/>  You can use in local and customize the code as needed, I am completing the documentation as I am getting time._
+
 ## All Tools List
 [1.Bulk Page Properties Editor](https://github.com/tusharbhite/Tushar-AEM-Tools/wiki/1.-Bulk-Page-Properties-Editor)<br/>
 [2.User Actions Audit](https://github.com/tusharbhite/Tushar-AEM-Tools/wiki/2.User-Actions-Audit)<br/>
@@ -34,3 +32,8 @@ _Note: All 15 tool's development is completed but since I may not have covered a
 1. Accessibility Reports
 1. Bulk Publish/Unpublish Pages/Assets
 1. Component Reference Updater
+
+
+<br/><br/>
+_Note: All 15 tool's development is completed but since I may not have covered all edge cases this is not directly production deployable. 
+<br/>  You can use in local and customize the code as needed, I am completing the documentation as I am getting time._
