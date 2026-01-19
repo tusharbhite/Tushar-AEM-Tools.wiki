@@ -1,10 +1,10 @@
 # Welcome to the Tushar-AEM-Tools wiki!
 
 
-🛠️ I am Tushar R B 4X Adober Certified Expert and having 5+ Years of experience in AEM Development, this is my Hobby Project. <br/>
-🛠️ As a solo developer and my love of AEM forced me to develop collection of 15+ AEM tools that will definitely help in day-to-day life of AEM Users.
+🛠️ I am Tushar R B 4X Adobe Certified Expert and having 5+ Years of experience in AEM Development, this is my Hobby Project which I completed slowly in weekends. <br/>
+🛠️ As a solo developer and my love of AEM forced me to develop collection of 15+ AEM tools that will definitely help in day-to-day life of variety of AEM Users.
 <br/>
-🛠️ These tools focus on Authoring Efficiency, Custom Reporting & JCR Maintenance etc.
+🛠️ This project is open source and these tools focus on Authoring Efficiency, Custom Reporting & JCR Maintenance etc.
 
 **These tools majorly covers these areas**<br/>
 ✅ Bulk operations (publish, delete, import, export)<br/>
@@ -15,8 +15,9 @@
 
 <img  alt="image" src="https://github.com/user-attachments/assets/b5390e4a-d639-43f3-b8e4-44c29e1fcf95" />
 
-
-_Note: All 15 tool's development is completed just documentation is pending._
+<br/><br/>
+_Note: All 15 tool's development is completed but since I may not have covered all edge cases this is not directly production deployable. 
+<br/>  You can use in local and customize the code as needed, I am completing the documentation as I am getting time._
 ## All Tools List
 [1.Bulk Page Properties Editor](https://github.com/tusharbhite/Tushar-AEM-Tools/wiki/1.-Bulk-Page-Properties-Editor)<br/>
 [2.User Actions Audit](https://github.com/tusharbhite/Tushar-AEM-Tools/wiki/2.User-Actions-Audit)<br/>
