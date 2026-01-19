@@ -15,9 +15,9 @@
 <img  alt="image" src="https://github.com/user-attachments/assets/b5390e4a-d639-43f3-b8e4-44c29e1fcf95" />
 
 ## All Tools List
-1. Bulk Properties Editor
-1. Resource Resolver Visualizer
+[1.Bulk Page Properties Editor](https://github.com/tusharbhite/Tushar-AEM-Tools/wiki/1.-Bulk-Page-Properties-Editor)
 1. Sightly Playground
+1. Resource Resolver Visualizer
 1. User Actions Audit
 1. Editable Configurations
 1. Reference Reports
