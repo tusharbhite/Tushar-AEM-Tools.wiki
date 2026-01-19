@@ -20,7 +20,6 @@
 [2.User Actions Audit](https://github.com/tusharbhite/Tushar-AEM-Tools/wiki/2.User-Actions-Audit)<br/>
 1. Sightly Playground
 1. Resource Resolver Visualizer
-1. User Actions Audit
 1. Editable Configurations
 1. Reference Reports
 1. Content Expiry
