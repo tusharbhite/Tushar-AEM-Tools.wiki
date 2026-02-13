@@ -4,6 +4,10 @@
 🛠️ I am Tushar R B 4X Adobe Certified Expert and having 5+ Years of experience in AEM Development, this is my Hobby Project which I completed slowly in weekends. <br/>
 🛠️ As a solo developer and my love of AEM forced me to develop collection of 15+ AEM tools that will definitely help in day-to-day life of variety of AEM Users.
 <br/>
+
+**Repo URL:** _https://github.com/tusharbhite/Tushar-AEM-Tools_
+**Clone URL:** _https://github.com/tusharbhite/Tushar-AEM-Tools.git_
+
 🛠️ This project is open source and these tools focus on Authoring Efficiency, Custom Reporting & JCR Maintenance etc.
 
 **These tools majorly covers these areas**<br/>
